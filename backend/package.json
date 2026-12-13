@@ -4,7 +4,7 @@
   "description": "DineOS-API - Smart Restaurant Management System API",
   "license": "ISC",
   "author": "Sreejith U",
-  "type": "commonjs",
+  "type": "module",
   "main": "server.js",
   "scripts": {
     "start": "nodemon server.js",
